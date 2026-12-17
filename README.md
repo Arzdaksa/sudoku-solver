@@ -1,7 +1,14 @@
-hey and welcome to my sudoku solver project
+# Sudoku solver
 
-This project was my final project for the python course i took in my first semester in collage.
-the algorithm took alot of time to finalize and to debug but after alot of trial and error i succeded at making it work.
-In this project there are some saved sudoku boards that the algorithm solved and also there is a new randomm board created everytime the project is run.
+**Any valid board in, the solved board out, printed and saved to `solved_sudoku.txt`.**
 
-have fun :)
+It narrows every empty cell to the digits its row, column and box still allow, fills what's certain, and repeats until the board is solved. My final project for my first-semester Python course.
+
+```bash
+python project.py
+```
+
+**Stack** · Python
+
+---
+<sub>More of my work: <a href="https://arzdaksa.github.io">arzdaksa.github.io</a></sub>
